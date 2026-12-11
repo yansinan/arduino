@@ -1,0 +1,14 @@
+# 第三方库（体积大、可单独获取，不入库）
+libraries/
+touchboard/
+
+# 构建产物
+*.hex
+*.elf
+*.bin
+*.map
+
+# 编辑器
+.vscode/
+.idea/
+.DS_Store
